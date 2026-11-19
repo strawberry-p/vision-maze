@@ -1,6 +1,6 @@
 extends CharacterBody3D
 
-
+const CAM_DIV = 200
 @export var SPEED = 5
 @export var JUMP_VELOCITY = 10
 var target_v = Vector3.ZERO
@@ -32,7 +32,9 @@ func _physics_process(delta: float) -> void:
 	var cam_kb_dir := Input.get_axis("cam_button_down","cam_button_up")
 	if cam_dir or cam_kb_dir:
 		print(cam_dir)
-		$Camera3D.rotation.x += cam_dir/20.0+cam_kb_dir/200.0
+		$Camera3D.rotation.x += cam_dir/20.0+cam_kb_dir/CAM_DIV
+	var cam_side_dir := Input.get_axis("cam_button_right","cam_button_left")
+	if cam_side_dir:
+		rotation.y += cam_side_dir/CAM_DIV
 		
-
 	move_and_slide()

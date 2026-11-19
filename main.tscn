@@ -23,6 +23,7 @@ mesh = SubResource("BoxMesh_4vkhl")
 shape = SubResource("BoxShape3D_7dm0k")
 
 [node name="Wall" parent="level" unique_id=866839182 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="Player" parent="." unique_id=1189692262 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 15, 0)

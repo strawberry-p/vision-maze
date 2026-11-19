@@ -33,5 +33,6 @@ func _physics_process(delta: float) -> void:
 	if cam_dir or cam_kb_dir:
 		print(cam_dir)
 		$Camera3D.rotation.x += cam_dir/20.0+cam_kb_dir/200.0
+		
 
 	move_and_slide()

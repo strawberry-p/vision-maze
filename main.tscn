@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bagpi8mdbnj17"]
 
+[ext_resource type="PackedScene" uid="uid://c4y5xhl1da573" path="res://wall.tscn" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://dvi3xlnh2uw0i" path="res://player.tscn" id="1_ig7tw"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_4vkhl"]
@@ -21,8 +22,33 @@ mesh = SubResource("BoxMesh_4vkhl")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="level/gnd" unique_id=1829888443]
 shape = SubResource("BoxShape3D_7dm0k")
 
+[node name="Wall" parent="level" unique_id=866839182 instance=ExtResource("1_0xm2m")]
+
 [node name="Player" parent="." unique_id=1189692262 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 15, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=45624144]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, -1, 0)
+transform = Transform3D(0.9848367, -0.17331778, -0.007596125, -0.007596125, -0.08682411, 0.9961947, -0.17331778, -0.9810314, -0.08682411, 0, -1, 0)
+
+[node name="SideLightX" type="DirectionalLight3D" parent="." unique_id=2083167358]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+light_energy = 0.1
+light_indirect_energy = 0.1
+sky_mode = 1
+
+[node name="SideLightX2" type="DirectionalLight3D" parent="." unique_id=1444511115]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, 0)
+light_energy = 0.1
+light_indirect_energy = 0.1
+sky_mode = 1
+
+[node name="SideLightZ" type="DirectionalLight3D" parent="." unique_id=267557590]
+light_energy = 0.1
+light_indirect_energy = 0.1
+sky_mode = 1
+
+[node name="SideLightZ2" type="DirectionalLight3D" parent="." unique_id=1514798879]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
+light_energy = 0.1
+light_indirect_energy = 0.1
+sky_mode = 1

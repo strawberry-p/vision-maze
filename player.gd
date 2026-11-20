@@ -35,6 +35,6 @@ func _physics_process(delta: float) -> void:
 		$Camera3D.rotation.x += cam_dir/20.0+cam_kb_dir/CAM_DIV
 	var cam_side_dir := Input.get_axis("cam_button_right","cam_button_left")
 	if cam_side_dir:
-		rotation.y += cam_side_dir/CAM_DIV
+		rotation.y += cam_side_dir/CAM_DIV*2
 		
 	move_and_slide()

@@ -24,29 +24,65 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("BoxShape3D_4vkhl")
 
 [node name="BarZ" type="Sprite3D" parent="." unique_id=1305578313]
-transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, -2.46, 1, 0.505)
+transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, -2.46, 1, 0.255)
 texture = SubResource("GradientTexture1D_oh6kn")
 
 [node name="BarZ2" type="Sprite3D" parent="." unique_id=2056866185]
-transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, 2.46, 1, 0.505)
+transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, 2.46, 1, 0.255)
 texture = SubResource("GradientTexture1D_oh6kn")
 
 [node name="BarZ3" type="Sprite3D" parent="." unique_id=171452883]
-transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, 2.46, 1, -0.505)
+transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, 2.46, 1, -0.255)
 texture = SubResource("GradientTexture1D_oh6kn")
 
 [node name="BarZ4" type="Sprite3D" parent="." unique_id=1812319085]
-transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, -2.46, 1, -0.505)
+transform = Transform3D(-4.371139e-08, -8, 0, 1, -3.496911e-07, 0, 0, 0, 1, -2.46, 1, -0.255)
 texture = SubResource("GradientTexture1D_oh6kn")
 
 [node name="BarZH" type="Sprite3D" parent="." unique_id=1823315127]
-transform = Transform3D(2.46, 0, 0, 0, 8, 0, 0, 0, 1, 0, 0.04, 0.505)
+transform = Transform3D(2.46, 0, 0, 0, 8, 0, 0, 0, 1, 0, 0.04, 0.255)
 texture = SubResource("GradientTexture1D_oh6kn")
 
 [node name="BarZH2" type="Sprite3D" parent="." unique_id=196583534]
-transform = Transform3D(2.46, 0, 0, 0, 8, 0, 0, 0, 1, 0, 0.04, -0.505)
+transform = Transform3D(2.46, 0, 0, 0, 8, 0, 0, 0, 1, 0, 0.04, -0.255)
 texture = SubResource("GradientTexture1D_oh6kn")
 
 [node name="BarZH3" type="Sprite3D" parent="." unique_id=1243683232]
-transform = Transform3D(2.46, 0, 0, 0, 8, 0, 0, 0, 1, 0, 2.04, -0.505)
+transform = Transform3D(2.46, 0, 0, 0, 8, 0, 0, 0, 1, 0, 1.96, -0.255)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarZH4" type="Sprite3D" parent="." unique_id=1990992341]
+transform = Transform3D(2.46, 0, 0, 0, 8, 0, 0, 0, 1, 0, 1.96, 0.255)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarXH" type="Sprite3D" parent="." unique_id=1686785505]
+transform = Transform3D(-1.0927847e-08, 0, 1, 0, 8, 0, -0.25, 0, -4.371139e-08, 2.505, 0.04, 0)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarXH2" type="Sprite3D" parent="." unique_id=1819732362]
+transform = Transform3D(-1.0927847e-08, 0, 1, 0, 8, 0, -0.25, 0, -4.371139e-08, 2.505, 1.96, 0)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarXH3" type="Sprite3D" parent="." unique_id=1482414507]
+transform = Transform3D(-1.0927847e-08, 0, 1, 0, 8, 0, -0.25, 0, -4.371139e-08, -2.505, 1.96, 0)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarXH4" type="Sprite3D" parent="." unique_id=234202580]
+transform = Transform3D(-1.0927847e-08, 0, 1, 0, 8, 0, -0.25, 0, -4.371139e-08, -2.505, 0.04, 0)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarX" type="Sprite3D" parent="." unique_id=562171458]
+transform = Transform3D(1.9106855e-15, 3.496911e-07, 1, 1, -3.496911e-07, 0, 4.371139e-08, 8, -4.371139e-08, 2.505, 1, -0.21)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarX2" type="Sprite3D" parent="." unique_id=1262357701]
+transform = Transform3D(1.9106855e-15, 3.496911e-07, 1, 1, -3.496911e-07, 0, 4.371139e-08, 8, -4.371139e-08, 2.505, 1, 0.21)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarX3" type="Sprite3D" parent="." unique_id=180125608]
+transform = Transform3D(1.9106855e-15, 3.496911e-07, 1, 1, -3.496911e-07, 0, 4.371139e-08, 8, -4.371139e-08, -2.505, 1, 0.21)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarX4" type="Sprite3D" parent="." unique_id=280014357]
+transform = Transform3D(1.9106855e-15, 3.496911e-07, 1, 1, -3.496911e-07, 0, 4.371139e-08, 8, -4.371139e-08, -2.505, 1, -0.21)
 texture = SubResource("GradientTexture1D_oh6kn")

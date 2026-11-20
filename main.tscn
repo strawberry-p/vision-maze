@@ -12,7 +12,7 @@ size = Vector3(20, 1, 20)
 [node name="main" type="Node3D" unique_id=1618582620]
 
 [node name="level" type="Node3D" parent="." unique_id=761415993]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 
 [node name="gnd" type="StaticBody3D" parent="level" unique_id=542443531]
 
@@ -23,7 +23,7 @@ mesh = SubResource("BoxMesh_4vkhl")
 shape = SubResource("BoxShape3D_7dm0k")
 
 [node name="Wall" parent="level" unique_id=866839182 instance=ExtResource("1_0xm2m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 
 [node name="Player" parent="." unique_id=1189692262 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 15, 0)

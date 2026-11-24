@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://u1cvoj007x6o"]
+
+[ext_resource type="Material" uid="uid://opc2v8oayyp5" path="res://frame_material.tres" id="1_ku7s0"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_wukx8"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ocbss"]
+resource_local_to_scene = true
+shading_mode = 0
+albedo_texture = SubResource("ViewportTexture_wukx8")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_wukx8"]
+size = Vector2(1, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_wukx8"]
+material = ExtResource("1_ku7s0")
+radius = 0.01
+height = 1.02
+
+[node name="Vision3D" type="Node3D" unique_id=1637388017]
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=708239078]
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=1365672455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="VisionMesh" type="MeshInstance3D" parent="." unique_id=767853399]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_ocbss")
+gi_mode = 0
+mesh = SubResource("PlaneMesh_wukx8")
+
+[node name="FrameMesh" type="MeshInstance3D" parent="." unique_id=1762739437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.501, 0, 0)
+mesh = SubResource("CapsuleMesh_wukx8")
+
+[node name="FrameMesh2" type="MeshInstance3D" parent="." unique_id=1114313547]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.501, 0, 0)
+mesh = SubResource("CapsuleMesh_wukx8")
+
+[node name="FrameMesh3" type="MeshInstance3D" parent="." unique_id=989514295]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, -0.501, 0)
+mesh = SubResource("CapsuleMesh_wukx8")
+
+[node name="FrameMesh4" type="MeshInstance3D" parent="." unique_id=672251933]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0.501, 0)
+mesh = SubResource("CapsuleMesh_wukx8")

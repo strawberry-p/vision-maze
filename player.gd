@@ -2,7 +2,7 @@ extends CharacterBody3D
 
 const CAM_DIV = 200
 @export var SPEED = 5
-@export var JUMP_VELOCITY = 10
+@export var JUMP_VELOCITY = 8
 var target_v = Vector3.ZERO
 
 

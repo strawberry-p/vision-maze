@@ -18,3 +18,10 @@ extends StaticBody3D
 	set(val):
 		global_position.z = val*4.5/2
 		editor_z = val
+
+@export var editor_align: bool = false:
+	get: return editor_align
+	set(val):
+		global_position = Vector3(editor_x*4.5/2,0.5,editor_z*4.5/2)
+		rotation_degrees.y = editor_rotate*45
+		editor_align = val

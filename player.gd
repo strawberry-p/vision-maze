@@ -19,7 +19,7 @@ func place_vision() -> void:
 	var pos: Vector3 = cam_ray.get_collision_point()
 	var norm: Vector3 = cam_ray.get_collision_normal()
 	vision.global_position = pos+norm/100.0
-	vision.look_at(vision.global_position+norm)
+	vision.look_mod(vision.global_position+norm)
 	vision.visible = true
 
 func _physics_process(delta: float) -> void:

@@ -36,5 +36,7 @@ func _physics_process(delta: float) -> void:
 	var cam_side_dir := Input.get_axis("cam_button_right","cam_button_left")
 	if cam_side_dir:
 		rotation.y += cam_side_dir/CAM_DIV*2
-		
+	var test_vision_dir := Input.get_axis("test_forward","test_back")
+	var test_vision_node: Node3D = get_parent().get_node("level/TestVision")
+	if test_vision_dir: test_vision_node.global_position.x += test_vision_dir/CAM_DIV
 	move_and_slide()

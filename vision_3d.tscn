@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://u1cvoj007x6o"]
 
+[ext_resource type="Script" uid="uid://crrg10830ifqp" path="res://vision_3d.gd" id="1_fkkkk"]
 [ext_resource type="Material" uid="uid://opc2v8oayyp5" path="res://frame_material.tres" id="1_ku7s0"]
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_wukx8"]
@@ -19,6 +20,7 @@ radius = 0.01
 height = 1.02
 
 [node name="Vision3D" type="Node3D" unique_id=1637388017]
+script = ExtResource("1_fkkkk")
 
 [node name="SubViewport" type="SubViewport" parent="." unique_id=708239078]
 

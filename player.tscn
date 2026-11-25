@@ -14,3 +14,7 @@ shape = SubResource("CylinderShape3D_4vkhl")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1961862804]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 fov = 50.0
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=1260279265]
+enabled = false
+target_position = Vector3(0, 0, -3)

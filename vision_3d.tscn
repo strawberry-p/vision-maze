@@ -51,4 +51,7 @@ transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0
 mesh = SubResource("CapsuleMesh_wukx8")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1924220094]
-omni_range = 0.8
+light_color = Color(0.53333336, 0.53333336, 0.53333336, 1)
+light_energy = 10.0
+omni_range = 1.0
+omni_attenuation = 0.5

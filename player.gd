@@ -2,9 +2,25 @@ extends CharacterBody3D
 
 const CAM_DIV = 200
 @export var SPEED = 5
-@export var JUMP_VELOCITY = 8
+@export var JUMP_VELOCITY = 7
 var target_v = Vector3.ZERO
+var cam_ray: RayCast3D
+var vision: Node3D
+func _ready() -> void:
+	await get_tree().create_timer(0.1).timeout #best solution to timing violations. verilator certified.
+	vision = get_parent().get_node("level/Vision3D")
+	cam_ray = $Camera3D/RayCast3D
+	cam_ray.add_exception(self)
+	cam_ray.enabled = true
 
+func place_vision() -> void:
+	vision.visible = false
+	if not cam_ray.is_colliding(): return
+	var pos: Vector3 = cam_ray.get_collision_point()
+	var norm: Vector3 = cam_ray.get_collision_normal()
+	vision.global_position = pos+norm/100.0
+	vision.look_at(vision.global_position+norm)
+	vision.visible = true
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -36,6 +52,7 @@ func _physics_process(delta: float) -> void:
 	var cam_side_dir := Input.get_axis("cam_button_right","cam_button_left")
 	if cam_side_dir:
 		rotation.y += cam_side_dir/CAM_DIV*2
+	if Input.is_action_just_released("place_vision"): place_vision()
 	var test_vision_dir := Input.get_axis("test_forward","test_back")
 	var test_vision_node: Node3D = get_parent().get_node("level/TestVision")
 	if test_vision_dir: test_vision_node.global_position.x += test_vision_dir/CAM_DIV

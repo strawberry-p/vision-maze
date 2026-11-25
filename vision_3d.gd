@@ -1,6 +1,7 @@
 extends Node3D
-@export var cam_offset: Vector3 = Vector3(0,0,-1)
+@export var cam_offset: float = 1
 @onready var camera: Camera3D = $SubViewport/Camera3D
+var last_tsf: Transform3D = Transform3D.IDENTITY
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	basis_debug()
@@ -20,4 +21,7 @@ func basis_debug() -> void:
 	print("dbg  vis "+str(-global_basis.z)+" cam "+str(-camera.global_basis.z)+" vpos "+str(global_position)+" cpos "+str(camera.global_position)+" delta "+str(camera.global_position-global_position)+" cam_off "+str(cam_offset))
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	camera.global_transform = global_transform*Transform3D(Basis.IDENTITY,cam_offset)
+	if global_transform != last_tsf:
+		camera.global_transform = global_transform
+		camera.global_position -= camera.global_basis.z*cam_offset
+		last_tsf = global_transform

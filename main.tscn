@@ -24,91 +24,146 @@ mesh = SubResource("BoxMesh_4vkhl")
 shape = SubResource("BoxShape3D_7dm0k")
 
 [node name="Wall" parent="level" unique_id=866839182 instance=ExtResource("1_0xm2m")]
+editor_x = 0
+editor_z = 0
 
 [node name="Wall2" parent="level" unique_id=1120730873 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 5)
+editor_x = 0
+editor_z = 0
 
 [node name="Wall3" parent="level" unique_id=883843081 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0.5, 0)
+editor_x = 2
+editor_z = 0
 
 [node name="Wall4" parent="level" unique_id=962717221 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.5, 5)
+editor_x = 0
+editor_z = 0
 
 [node name="Wall5" parent="level" unique_id=1431624293 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.25, 0.5, -2.25)
 editor_rotate = 2
+editor_x = 1
+editor_z = -1
 
 [node name="Wall6" parent="level" unique_id=1490708565 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.25, 0.5, -2.25)
 editor_rotate = 2
+editor_x = -1
+editor_z = -1
 
 [node name="Wall7" parent="level" unique_id=2051483937 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -4.5)
+editor_x = 0
+editor_z = -2
 
 [node name="Wall8" parent="level" unique_id=896115206 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.5, 5)
+editor_x = 2
+editor_z = 0
 
 [node name="Wall9" parent="level" unique_id=874981902 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.5, 0)
+editor_x = 4
+editor_z = 0
 
 [node name="Wall10" parent="level" unique_id=1722542067 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.5, 0.5, -4.5)
+editor_x = 0
+editor_z = 0
 
 [node name="Wall11" parent="level" unique_id=422368134 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.5, -4.5)
+editor_x = 4
+editor_z = -2
 
 [node name="Wall12" parent="level" unique_id=676520023 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0.5, 5)
+editor_x = 0
+editor_z = 0
 
 [node name="Wall13" parent="level" unique_id=178326572 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.5, 0.5, 0)
+editor_x = 6
+editor_z = 0
 
 [node name="Wall14" parent="level" unique_id=2070819130 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0.5, -4.5)
+editor_x = 8
+editor_z = -2
 
 [node name="Wall15" parent="level" unique_id=380211783 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.25, 0.5, -2.25)
 editor_rotate = 2
+editor_x = 0
+editor_z = -1
 
 [node name="Wall16" parent="level" unique_id=1461519097 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.25, 0.5, 2.25)
 editor_rotate = 2
+editor_x = 9
+editor_z = 1
 
 [node name="Wall17" parent="level" unique_id=761720784 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.25, 0.5, 6.75)
 editor_rotate = 2
+editor_x = 9
+editor_z = 3
 
 [node name="Wall18" parent="level" unique_id=1721054159 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.5, 0.5, 9)
+editor_x = 6
+editor_z = 4
 
 [node name="Wall19" parent="level" unique_id=1380414215 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.5, 9)
+editor_x = 4
+editor_z = 4
 
 [node name="Wall20" parent="level" unique_id=1955126157 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0.5, 9)
+editor_x = 8
+editor_z = 4
 
 [node name="Wall21" parent="level" unique_id=1141935369 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 9)
+editor_x = 0
+editor_z = 4
 
 [node name="Wall22" parent="level" unique_id=1695825114 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0.5, 9)
+editor_x = -2
+editor_z = 4
 
 [node name="Wall23" parent="level" unique_id=234150894 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0.5, 9)
+editor_x = 1
+editor_z = 4
 
 [node name="Wall24" parent="level" unique_id=1719429286 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.75, 0.5, 2.25)
 editor_rotate = 2
+editor_x = -3
+editor_z = 1
 
 [node name="Wall25" parent="level" unique_id=1722260562 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.75, 0.5, 6.75)
 editor_rotate = 2
+editor_x = -3
+editor_z = 3
 
 [node name="Wall26" parent="level" unique_id=1079715090 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0.5, 0)
+editor_x = -2
+editor_z = 0
 
 [node name="Vision3D" parent="level" unique_id=1637388017 instance=ExtResource("2_h2yge")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.5, 1, -0.26)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.5, 1.5, -0.26)
+
+[node name="Vision3D2" parent="level" unique_id=2106568633 instance=ExtResource("2_h2yge")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -3.5, 1.5, -0.26)
 
 [node name="Player" parent="." unique_id=1189692262 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 15, 0)

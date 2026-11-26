@@ -8,6 +8,8 @@ var cam_ray: RayCast3D
 var vision: Node3D
 func _ready() -> void:
 	await get_tree().create_timer(0.1).timeout #best solution to timing violations. verilator certified.
+	add_to_group("player")
+	SIG.next.connect(next_level)
 	vision = get_parent().get_node("level/Vision3D")
 	cam_ray = $Camera3D/RayCast3D
 	cam_ray.add_exception(self)
@@ -31,6 +33,9 @@ func spawn() -> void:
 		global_position = Vector3(0,10,0)
 		print("missing Spawn node")
 	
+func next_level() -> void:
+	get_tree().change_scene_to_file("res://final.tscn")
+
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -64,6 +69,6 @@ func _physics_process(delta: float) -> void:
 		rotation.y += cam_side_dir/CAM_DIV*2
 	if Input.is_action_just_released("place_vision"): place_vision()
 	var test_vision_dir := Input.get_axis("test_forward","test_back")
-	var test_vision_node: Node3D = get_parent().get_node("level/TestVision")
-	if test_vision_dir: test_vision_node.global_position.x += test_vision_dir/CAM_DIV
+	var test_vision_node: Node3D = get_parent().get_node_or_null("level/TestVision")
+	if test_vision_dir and test_vision_node: test_vision_node.global_position.x += test_vision_dir/CAM_DIV
 	move_and_slide()

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://br6snv4ueq11j"]
 
 [ext_resource type="PackedScene" uid="uid://c4y5xhl1da573" path="res://wall.tscn" id="1_h0aww"]
+[ext_resource type="PackedScene" uid="uid://dvi3xlnh2uw0i" path="res://player.tscn" id="2_tvybu"]
 
 [sub_resource type="Gradient" id="Gradient_oh6kn"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
@@ -16,6 +17,12 @@ albedo_color = Color(0, 0, 0, 1)
 material = SubResource("StandardMaterial3D_h0aww")
 text = "your did it :)"
 font_size = 32
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tvybu"]
+size = Vector3(4.5, 0.5, 4.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_tvybu"]
+size = Vector3(4.5, 0.5, 4.5)
 
 [node name="final" type="Node3D" unique_id=983244220]
 
@@ -47,24 +54,35 @@ editor_x = 1
 editor_z = 0
 editor_align = false
 
-[node name="WallR" parent="level" unique_id=1781198316 instance=ExtResource("1_h0aww")]
-transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0, 0.5, 0)
-editor_rotate = 2
-editor_x = 0
-editor_z = 0
-editor_align = false
-
-[node name="WallR2" parent="level" unique_id=930794483 instance=ExtResource("1_h0aww")]
-transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, -2, 0.5, 0)
-editor_rotate = 2
-editor_x = -1
-editor_z = 0
-editor_align = false
-
 [node name="BarZH" type="Sprite3D" parent="level" unique_id=38003759]
 transform = Transform3D(2.46, 0, 0, 0, -6.993822e-07, -1, 0, 16, -4.371139e-08, 0, 0.755, 0)
+texture = SubResource("GradientTexture1D_oh6kn")
+
+[node name="BarZH2" type="Sprite3D" parent="level" unique_id=733097670]
+transform = Transform3D(-1.0753001e-07, 16, -6.993822e-07, 0, -6.993822e-07, -16, -2.46, -6.993822e-07, 3.0570967e-14, 0, 0.755, 0)
 texture = SubResource("GradientTexture1D_oh6kn")
 
 [node name="StayWinning" type="MeshInstance3D" parent="level" unique_id=167832280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -1.995)
 mesh = SubResource("TextMesh_4vkhl")
+
+[node name="Sprite3D" type="Sprite3D" parent="level" unique_id=919279656]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="level" unique_id=1786912769]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="level/StaticBody3D" unique_id=205037148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_tvybu")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="level/StaticBody3D" unique_id=524156648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("BoxMesh_tvybu")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="level" unique_id=1567163455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+omni_range = 4.0
+
+[node name="Player" parent="." unique_id=1189692262 instance=ExtResource("2_tvybu")]
+
+[node name="Spawn" type="Node3D" parent="." unique_id=995947175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)

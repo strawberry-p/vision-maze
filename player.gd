@@ -2,7 +2,7 @@ extends CharacterBody3D
 
 const CAM_DIV = 200
 @export var SPEED = 5
-@export var JUMP_VELOCITY = 7
+@export var JUMP_VELOCITY = 4
 var target_v = Vector3.ZERO
 var cam_ray: RayCast3D
 var vision: Node3D
@@ -66,7 +66,7 @@ func _physics_process(delta: float) -> void:
 		$Camera3D.rotation.x += cam_dir/20.0+cam_kb_dir/CAM_DIV
 	var cam_side_dir := Input.get_axis("cam_button_right","cam_button_left")
 	if cam_side_dir:
-		rotation.y += cam_side_dir/CAM_DIV*2
+		rotation.y += cam_side_dir/CAM_DIV*3
 	if Input.is_action_just_released("place_vision"): place_vision()
 	var test_vision_dir := Input.get_axis("test_forward","test_back")
 	var test_vision_node: Node3D = get_parent().get_node_or_null("level/TestVision")

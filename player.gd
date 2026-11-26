@@ -12,6 +12,7 @@ func _ready() -> void:
 	cam_ray = $Camera3D/RayCast3D
 	cam_ray.add_exception(self)
 	cam_ray.enabled = true
+	spawn()
 
 func place_vision() -> void:
 	vision.visible = false
@@ -21,6 +22,15 @@ func place_vision() -> void:
 	vision.global_position = pos+norm/100.0
 	vision.look_mod(vision.global_position-norm)
 	vision.visible = true
+func s() -> Node3D: return get_parent().get_node_or_null("Spawn")
+
+func spawn() -> void:
+	var sp = s()
+	if sp: global_position = sp.global_position
+	else:
+		global_position = Vector3(0,10,0)
+		print("missing Spawn node")
+	
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.

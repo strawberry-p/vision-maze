@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c4y5xhl1da573" path="res://wall.tscn" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://dvi3xlnh2uw0i" path="res://player.tscn" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://u1cvoj007x6o" path="res://vision_3d.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b8dpikkudhiiq" path="res://goal.tscn" id="3_1bvp3"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_4vkhl"]
 size = Vector3(60, 1, 60)
@@ -239,12 +240,6 @@ editor_x = 4
 editor_z = -8
 editor_align = true
 
-[node name="Wall39" parent="level" unique_id=1003600930 instance=ExtResource("1_0xm2m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.5, 0.5, -18)
-editor_x = 6
-editor_z = -8
-editor_align = true
-
 [node name="Wall40" parent="level" unique_id=1056037282 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.75, 0.5, -15.75)
 editor_rotate = 2
@@ -304,10 +299,10 @@ editor_z = -10
 editor_align = true
 
 [node name="Wall49" parent="level" unique_id=1962910814 instance=ExtResource("1_0xm2m")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.25, 0.5, -15.75)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.25, 0.5, -20.25)
 editor_rotate = 2
-editor_x = 9
-editor_z = -7
+editor_x = -1
+editor_z = -9
 editor_align = true
 
 [node name="Wall50" parent="level" unique_id=1563730908 instance=ExtResource("1_0xm2m")]
@@ -329,6 +324,83 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.7
 editor_rotate = 2
 editor_x = 7
 editor_z = -9
+editor_align = true
+
+[node name="Wall53" parent="level" unique_id=1032144986 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.75, 0.5, -20.25)
+editor_rotate = 2
+editor_x = 3
+editor_z = -9
+editor_align = true
+
+[node name="Wall54" parent="level" unique_id=169836833 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 0.5, -27)
+editor_x = 2
+editor_z = -12
+editor_align = true
+
+[node name="Wall55" parent="level" unique_id=2124875717 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.5, -27)
+editor_x = 4
+editor_z = -12
+editor_align = true
+
+[node name="Wall56" parent="level" unique_id=943001483 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.5, 0.5, -27)
+editor_x = 6
+editor_z = -12
+editor_align = true
+
+[node name="Wall57" parent="level" unique_id=517333059 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0.5, -27)
+editor_x = 8
+editor_z = -12
+editor_align = true
+
+[node name="Wall58" parent="level" unique_id=101706904 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.25, 0.5, -24.75)
+editor_rotate = 2
+editor_x = 9
+editor_z = -11
+editor_align = true
+
+[node name="Wall59" parent="level" unique_id=27709138 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -22.5)
+editor_x = 0
+editor_z = -10
+editor_align = true
+
+[node name="Wall60" parent="level" unique_id=494441971 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.75, 0.5, -20.25)
+editor_rotate = 2
+editor_x = -3
+editor_z = -9
+editor_align = true
+
+[node name="Wall61" parent="level" unique_id=812451426 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -27)
+editor_x = 0
+editor_z = -12
+editor_align = true
+
+[node name="Wall62" parent="level" unique_id=1120986541 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.75, 0.5, -15.75)
+editor_rotate = 2
+editor_x = -3
+editor_z = -7
+editor_align = true
+
+[node name="Wall63" parent="level" unique_id=2085281507 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.75, 0.5, -24.75)
+editor_rotate = 2
+editor_x = -3
+editor_z = -11
+editor_align = true
+
+[node name="Wall64" parent="level" unique_id=222714616 instance=ExtResource("1_0xm2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0.5, -27)
+editor_x = -2
+editor_z = -12
 editor_align = true
 
 [node name="Vision3D" parent="level" unique_id=1637388017 instance=ExtResource("2_h2yge")]
@@ -370,6 +442,9 @@ editor_z = 2
 enable_editor_align = false
 editor_align = false
 
+[node name="Goal" parent="level" unique_id=1260833819 instance=ExtResource("3_1bvp3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -20.25)
+
 [node name="Player" parent="." unique_id=1189692262 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 15, 0)
 
@@ -399,3 +474,6 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0
 light_energy = 0.1
 light_indirect_energy = 0.1
 sky_mode = 1
+
+[node name="Spawn" type="Node3D" parent="." unique_id=984196567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.25, 4.5, 6.75)
